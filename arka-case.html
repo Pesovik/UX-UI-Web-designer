@@ -51,7 +51,7 @@
       text-align: center;
     }
     .case-content {
-      max-width: 800px;
+      max-width: 100%;
       margin: 0 auto;
       padding-bottom: 80px;
     }
@@ -71,7 +71,7 @@
       font-size: 18px;
       line-height: 1.7;
       color: var(--secondary);
-      margin-bottom: 16px;
+      margin-bottom: 24px;
     }
     .case-section ul { list-style: none; padding: 0; }
     .case-section ul li {
@@ -126,6 +126,7 @@
       object-fit: cover;   /* Обрезает лишнее, чтобы картинка заполнила блок без искажений */
       height: 100%;
       margin-bottom: 0;    /* Убираем отступ снизу, так как сетка уже дает gap */
+      background: #171A1E;
     }
 
     /* Адаптив */
@@ -138,12 +139,81 @@
         aspect-ratio: auto; /* На телефоне пусть будут своего размера */
       }
     }
+            /* Стили для списка задач */
+    .challenge-list {
+      list-style: none;
+      padding: 0;
+      margin:  0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px; /* Отступ между пунктами */
+    }
+
+    .challenge-list li {
+      position: relative;
+      padding-left: 20px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: var(--secondary);
+      margin: 0; /* Убираем все внешние отступы */
+    }
+
+    .challenge-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: bold;
+      font-size: 20px;
+      line-height: 1;
+      top: 4px; /* Чуть опускаем точку, чтобы она была по центру первой строки */
+    }
+
+    /* Убираем лишние отступы у параграфов внутри списка, если они там есть */
+    .challenge-list p {
+      margin: 0;
+    }
+
+    /* Кастомная точка (маркер) */
+    .challenge-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent); /* Синий акцент */
+      font-weight: bold;
+      font-size: 20px;
+      line-height: 1;
+      top: 2px;
+    }
+        /* Убираем отступы у всех элементов внутри списка */
+    .challenge-list, 
+    .challenge-list li, 
+    .challenge-list p {
+      margin: 0 !important; /* !important перебьет любые старые стили */
+      padding-top: 0 !important;
+      padding-bottom: 0 !important;
+    }
+
+    /* Задаем отступ между пунктами только через gap */
+    .challenge-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px !important;
+      padding-left: 0;
+      margin-top: 16px !important; /* Отступ от заголовка до списка */
+      margin-bottom: 24px !important; /* Отступ от списка до следующего блока */
+    }
+
+    .challenge-list li {
+      position: relative;
+      padding-left: 20px !important; /* Оставляем отступ для точки */
+    }
   </style>
 </head>
 <body>
   <div class="site-frame">
     <header class="header">
-      <a class="wordmark" href="index.html" aria-label="Homepage">SNIAZHANA HAIDUCHONAK</a>
+      <a class="wordmark" href="index.html" aria-label="Homepage">Snezhana Haiduchonok</a>
       <nav class="navigation" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="index.html#about">About</a>
@@ -168,16 +238,22 @@
         <div class="case-section">
           <h2>The Challenge</h2>
           <p>
-            The task required creating a complete website for a premium event space (АРКА 123) 
-            that highlights its unique features: huge arched windows with a view of the National Library. 
-            The project demanded full-cycle development: 3D visualization, a brand character, and complex animations.
+            The task was to create a complete website for ARKA 123, a premium event space in Minsk
           </p>
           <p>
-            <strong>The main difficulty</strong> was maintaining absolute visual consistency. 
-            The AI-generated 3D room had to perfectly match the real proportions and layout of the provided photos. 
-            Additionally, keeping the brand character's face completely consistent and undistorted 
-            across different video scenes was a significant technical challenge for the neural networks.
+            The website needed to showcase the venue’s unique architecture, including its large arched windows overlooking the National Library,
+             and present its services in an engaging way.
           </p>
+          <p>
+            The assignment included several creative and technical challenges: 3D space visualization,
+             a consistent brand character, video generation, logo animation and website development.
+          </p>
+          <p><strong>Key challenges:</strong></p>
+          <ul class="challenge-list">
+            <li>Preserving the real room proportions and layout in the 3D visualization.</li>
+            <li>Maintaining a consistent character appearance across generated images and video scenes.</li>
+            <li>Bringing all visual elements together in one interactive website.</li>
+          </ul>
         </div>
 
         <!-- БЛОК ПЕРСОНАЖА -->
@@ -192,7 +268,35 @@
           <h2>3D Room Visualization</h2>
           <p>A fully 3D-rendered room that preserves the actual layout and arched windows (4x3.5m). Users can see the space in different configurations.</p>
           <img class="case-image-full" src="images/arka-3d.png" alt="3D Room" loading="lazy">
+          <div class="case-text-content" style="margin-top: 24px;">
+            <p>One of the main goals was to create an interactive 3D representation of the venue while preserving its real architectural proportions and layout.</p>
+            <p>Using the provided room references, I created a 3D scene that allows visitors to explore the space and see different furniture arrangements.</p>
+            <p>The result makes it easier to understand the venue before booking.</p>
+          </div>
+
+                  <!-- БЛОК 3D КОМНАТЫ -->
+        <div class="case-section">
+          <h2>3D Room Visualization</h2>
+          
+          <!-- Картинка 3D-комнаты -->
+          <img class="case-image-full" src="images/arka-3d.png" alt="3D Room" loading="lazy">
+          
+          <!-- Текст под фото -->
+          <div class="case-text-content" style="margin-top: 24px;">
+            <p>One of the main goals was to create an interactive 3D representation of the venue while preserving its real architectural proportions and layout.</p>
+            <p>Using the provided room references, I created a 3D scene that allows visitors to explore the space and see different furniture arrangements.</p>
+            <p>The result makes it easier to understand the venue before booking.</p>
+          </div>
+
+          <!-- НОВАЯ СЕТКА С 3 КАРТИНКАМИ -->
+          <div class="image-grid-three" style="margin-top: 32px;">
+            <img class="case-image-full" src="images/arka-room-1.png" alt="Layout 1" loading="lazy">
+            <img class="case-image-full" src="images/arka-room-2.png" alt="Layout 2" loading="lazy">
+            <img class="case-image-full" src="images/arka-room-3.png" alt="Layout 3" loading="lazy">
+          </div>
         </div>
+        </div>
+        
 
                 <!-- БЛОК ВИДЕО -->
         <div class="case-section">
