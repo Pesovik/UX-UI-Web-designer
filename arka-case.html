@@ -122,7 +122,7 @@
 
     /* Делаем все картинки в этой сетке одинаковыми по размеру */
     .image-grid-three .case-image-full {
-      aspect-ratio: 4 / 3; /* Пропорции: можно поменять на 16 / 9, если хотите шире */
+      aspect-ratio: 1145 / 750; /* Пропорции: можно поменять на 16 / 9, если хотите шире */
       object-fit: cover;   /* Обрезает лишнее, чтобы картинка заполнила блок без искажений */
       height: 100%;
       margin-bottom: 0;    /* Убираем отступ снизу, так как сетка уже дает gap */
@@ -208,6 +208,70 @@
       position: relative;
       padding-left: 20px !important; /* Оставляем отступ для точки */
     }
+        /* Стили для этапов создания персонажа */
+    .character-step {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--primary);
+    }
+
+    .step-desc {
+      margin: 0;
+      font-size: 14px;
+      color: var(--secondary);
+    }
+        /* Окно с живым сайтом */
+    .live-site-wrapper {
+      width: 100%;
+      height: 600px; /* Высота окна. Можно увеличить до 800px, если хотите показать больше */
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(245, 245, 245, 0.1);
+      margin: 32px 0;
+      background: #171A1E;
+      position: relative;
+    }
+
+    .live-site-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    /* Центрируем кнопку */
+    .result-actions {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 48px;
+    }
+
+    /* Детали проекта без разрывов */
+    .result-details {
+      display: flex;
+      flex-direction: column;
+      gap: 8px; /* Маленький отступ между строчками */
+      padding-top: 24px;
+      border-top: 1px solid rgba(245, 245, 245, 0.1);
+    }
+
+    .result-details p {
+      margin: 0; /* Убираем отступы, чтобы не было разрывов */
+      font-size: 16px;
+      color: var(--secondary);
+    }
+
+    .result-details strong {
+      color: var(--primary);
+      font-weight: 500;
+    }
   </style>
 </head>
 <body>
@@ -256,27 +320,14 @@
           </ul>
         </div>
 
-        <!-- БЛОК ПЕРСОНАЖА -->
-        <div class="case-section">
-          <h2>Character Design</h2>
-          <p>AI-generated consistent character for the brand presentation. The prompt was carefully tuned to maintain the same face and outfit across different angles.</p>
-          <img class="case-image-full" src="images/arka-character.png" alt="Brand Character" loading="lazy">
-        </div>
+       
 
         <!-- БЛОК 3D КОМНАТЫ -->
         <div class="case-section">
           <h2>3D Room Visualization</h2>
           <p>A fully 3D-rendered room that preserves the actual layout and arched windows (4x3.5m). Users can see the space in different configurations.</p>
-          <img class="case-image-full" src="images/arka-3d.png" alt="3D Room" loading="lazy">
-          <div class="case-text-content" style="margin-top: 24px;">
-            <p>One of the main goals was to create an interactive 3D representation of the venue while preserving its real architectural proportions and layout.</p>
-            <p>Using the provided room references, I created a 3D scene that allows visitors to explore the space and see different furniture arrangements.</p>
-            <p>The result makes it easier to understand the venue before booking.</p>
-          </div>
 
-                  <!-- БЛОК 3D КОМНАТЫ -->
-        <div class="case-section">
-          <h2>3D Room Visualization</h2>
+        
           
           <!-- Картинка 3D-комнаты -->
           <img class="case-image-full" src="images/arka-3d.png" alt="3D Room" loading="lazy">
@@ -288,6 +339,8 @@
             <p>The result makes it easier to understand the venue before booking.</p>
           </div>
 
+           <h3 style="margin-top: 48px; margin-bottom: 16px; font-size: 20px; font-weight: 500; color: var(--primary);">Interactive 3D environment</h3>
+
           <!-- НОВАЯ СЕТКА С 3 КАРТИНКАМИ -->
           <div class="image-grid-three" style="margin-top: 32px;">
             <img class="case-image-full" src="images/arka-room-1.png" alt="Layout 1" loading="lazy">
@@ -295,13 +348,51 @@
             <img class="case-image-full" src="images/arka-room-3.png" alt="Layout 3" loading="lazy">
           </div>
         </div>
-        </div>
+      
         
+                        <!-- БЛОК ПЕРСОНАЖА -->
+        <div class="case-section">
+          <h2>Character Design</h2>
+          <p>AI-generated consistent character for the brand presentation. The prompt was carefully tuned to maintain the same face and outfit across different angles.</p>
+          
+          <!-- Большая картинка с 4 ракурсами -->
+          <img class="case-image-full" src="images/arka-character.png" alt="Brand Character" loading="lazy" style="margin-bottom: 24px;">
+          
+          <p>The brand character, Anna, was created to give ARKA 123 a more personal and welcoming identity. The goal was to develop a consistent visual appearance that could be reused across different scenes and media. I refined the prompts to maintain the same facial features, outfit and overall look from different angles.</p>
+
+          <!-- Сетка с этапами создания (3 колонки) -->
+          <h3>Character Generation Process</h3>
+          <div class="image-grid-three" style="margin-top: 32px;">
+            <div class="character-step">
+              <img class="case-image-full" src="images/arka-char-exploration.png" alt="Exploration" loading="lazy">
+              <h4 class="step-title">Exploration</h4>
+              <p class="step-desc">Initial prompt search</p>
+            </div>
+            
+            <div class="character-step">
+              <img class="case-image-full" src="images/arka-char-refinement.png" alt="Refinement" loading="lazy">
+              <h4 class="step-title">Refinement</h4>
+              <p class="step-desc">Iterating on details</p>
+            </div>
+            
+            <div class="character-step">
+              <img class="case-image-full" src="images/arka-char-final.png" alt="Final character" loading="lazy">
+              <h4 class="step-title">Final character</h4>
+              <p class="step-desc">Consistent brand hero</p>
+            </div>
+          </div>
+        </div>
+
 
                 <!-- БЛОК ВИДЕО -->
         <div class="case-section">
           <h2>Hero Video Generation</h2>
-          <p>The brand hero is presented through a series of video scenes. I used AI tools to generate the base images and then animate them into smooth video transitions.</p>
+          <h3>Turning static images into motion.</h3>
+          <p>To bring the brand character to life, I created a series of visual scenes using AI-generated images and image-to-video generation.
+
+Kling AI was used to animate the selected frames and create smooth transitions between scenes.
+
+The final video was designed to become part of the website's hero experience.</p>
           
           <h3>Source Frames (Generated with Kling AI)</h3>
           
@@ -312,12 +403,34 @@
             <img class="case-image-full" src="images/video_screen_2.png" alt="Video Frame 3" loading="lazy">
           </div>
         </div>
+
+           <!-- БЛОК Логотипа -->
+        <div class="case-section">
+          <h2>Logo Animation</h2>
+          <h3>Giving the logo a motion identity.</h3>
+          <p>The logo animation was created using custom CSS and JavaScript.
+
+The motion concept combines a spring-like letter animation with the drawing of an architectural arch, connecting the brand mark with the venue's distinctive design.
+
+The animation is used in the website preloader and hover interaction.</p>
+          
+           <h3>Preloader Animation</h3>
+          
+          <div style="max-width: 800px; margin-top: 24px;">
+            <video class="case-video" autoplay loop muted playsinline src="images/logo-preloader.mp4" style="width: 100%; border-radius: 16px; border: 1px solid rgba(245, 245, 245, 0.05); background: #171A1E; display: block;"></video>
+            <p class="step-desc" style="margin-top: 12px; font-weight: 500;">Logo animation sequence: drawing the arch, library view, and digits (0–3.6s)</p>
+          </div>
+        </div>
         
         <!-- БЛОК ПРОЦЕССА -->
         <div class="case-section">
           <h2>How I Did It (AI Workflow)</h2>
           <p>
-            To complete the task within 9 hours, I broke the workflow down into specific steps, managing different AI tools for each part:
+            I used different AI tools depending on the task, combining generated visuals with custom code and manual refinement.
+
+The workflow involved image generation, video animation, 3D scene creation and website development.
+
+Rather than relying on a single tool, I selected the tools that best suited each part of the project:
           </p>
           <ul>
             <li><strong>Logo Animation:</strong> Generated precise CSS/JS code using Claude to create a spring animation of letters and drawing an arch.</li>
@@ -337,11 +450,22 @@
         <div class="case-section">
           <h2>The Result</h2>
           <p>
-            A fully interactive website that fully meets the technical requirements. 
-            This project demonstrates the power of prompt engineering and the ability to manage 
-            multiple AI tools to replace a traditional development team.
+            The final result is a fully interactive website that brings together the visual identity, 3D space visualization, brand character and motion elements.
           </p>
-          <p><strong>Time spent: 9 hours.</strong></p>
+          <p> The website presents ARKA 123 as an event space, allowing visitors to explore the venue, discover available services and view booking options.The project was completed in 9 hours as part of a vibe-coding test assignment.</p>
+
+          <!-- Окно с живым сайтом (iframe) -->
+          <div class="live-site-wrapper">
+            <iframe src="https://pesovik.github.io/Arka-123/" title="ARKA 123 Live Website"></iframe>
+          </div>
+
+          
+           <div class="result-details">
+            <p><strong>Time spent:</strong> 9 hours</p>
+            <p><strong>Project type:</strong> AI-assisted website creation</p>
+            <p><strong>Deliverable:</strong> Interactive website</p>
+            <p><strong>Brand:</strong> Fictional concept</p>
+          </div>
           
           <a class="button" href="https://pesovik.github.io/Arka-123/" target="_blank" rel="noopener" style="margin-top: 24px;">
             View live site <span aria-hidden="true">↗</span>
