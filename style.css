@@ -737,7 +737,7 @@ h2 {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: var(--secondary);
+  color: var(--primary);
   margin: 0 0 16px;
 }
 
@@ -752,7 +752,7 @@ h2 {
   font-size: 16px;
   font-weight: 400;
   line-height: 1.5;
-  color: var(--primary);
+  color: var(--secondary);
   margin: 0 0 8px;
 }
 
