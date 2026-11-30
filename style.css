@@ -297,17 +297,6 @@ h1 {
   margin-bottom: 0;
 }
 
-.detail-title {
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  color: var(--primary);
-  margin-bottom: 16px;
-  text-transform: uppercase;
-  border-bottom: 1px solid rgb(245 245 245 / 12%);
-  padding-bottom: 8px;
-}
-
 .detail-list {
   list-style: none;
   padding: 0;
@@ -456,7 +445,7 @@ h2 {
 }
 
 .cta-content h2 {
-  color: #FFFFFF;
+  color: var(--primary);
   margin-top: 0;
   margin-bottom: 16px;
   font-size: clamp(32px, 4vw, 48px);
@@ -465,7 +454,7 @@ h2 {
 }
 
 .cta-content p {
-  color: #A0AAB5; /* Светло-серый, чтобы текст не сливался */
+  color: var(--secondary);
   font-size: 18px;
   margin: 0;
   max-width: 500px;
@@ -476,7 +465,7 @@ h2 {
   display: flex;
   gap: 24px;
   flex-shrink: 0;
-  align-items: center; /* <--- Вот это выравнивает кнопку и ссылку по центру */
+  align-items: center;
 }
 
 /* Белые кнопки с синим текстом */
@@ -498,11 +487,10 @@ h2 {
 }
 
 .button-cta:hover {
-  background: #E0E0E0; /* Чуть темнее белого, чтобы было видно наведение */
-  transform: translateY(-2px); /* Легкий подскок вверх */
+  background: var(--secondary); /* слегка серый hover */
+  transform: translateY(-2px);
 }
 
-/* Адаптив для мобильных (чтобы блок не ломался) */
 @media (max-width: 900px) {
   .cta-block {
     flex-direction: column;
@@ -528,11 +516,11 @@ h2 {
 .cta-link {
   display: inline-flex;
   align-items: center;
-  color: #F5F5F5; 
+  color: var(--secondary); 
   font-size: 16px;
   font-weight: 500;
   text-decoration: none;
-  border-bottom: 1px solid #F5F5F5; 
+  border-bottom: 1px solid var(--secondary); 
   padding-bottom: 2px;
   margin-top: 0; /* Убираем лишний сдвиг */
   transition: color 0.2s ease, border-color 0.2s ease;
@@ -540,14 +528,9 @@ h2 {
 }
 
 .cta-link:hover {
-  color: #A0AAB5; /* Светло-серый цвет текста */
-  border-color: #A0AAB5; /* Светло-серая линия подчеркивания */
-}
-/* Выравниваем кнопки в блоке контактов по центру */
-.cta-actions {
-  display: flex;
-  gap: 24px;
-  align-items: center;
+  color: var(--primary); /* белый при наведении */
+  border-color: var(--primary);
+  transform: translateY(-2px);   /* приподнимаем, как у .button-cta */
 }
 
 /* Переопределяем отступ для кнопки ТОЛЬКО внутри блока контактов */
@@ -676,5 +659,389 @@ h2 {
     width: auto; /* Отменяем растягивание на всю ширину */
     margin-top: 32px; /* Возвращаем отступ от текста */
     /* padding: 16px 40px; <- если нужно, чтобы она была чуть шире */
+  }
+}
+
+/* =========================================
+   CASE STUDY PAGES (UNIFIED SYSTEM)
+   ========================================= */
+
+.case-hero {
+  padding: clamp(52px, 7vh, 78px) 0 40px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--secondary);
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 34px;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--primary);
+}
+
+.case-title {
+  max-width: 1000px;
+  margin: 0 0 20px;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -.04em;
+  color: var(--primary);
+}
+
+.case-intro,
+.case-subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--secondary);
+  max-width: 800px;
+  margin: 0 0 48px;
+}
+
+.case-image-full {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 32px;
+  border: 1px solid rgb(245 245 245 / 10%);
+  display: block;
+}
+
+.image-caption {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--secondary);
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+/* Summary Grid (All in) */
+.case-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  margin: 48px 0 64px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgb(245 245 245 / 10%);
+}
+
+.summary-block h4 {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--secondary);
+  margin: 0 0 16px;
+}
+
+.summary-block ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.summary-block li,
+.summary-block p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--primary);
+  margin: 0 0 8px;
+}
+
+.summary-block p {
+  margin: 0;
+}
+
+/* Case Content & Sections */
+.case-content {
+  max-width: 100%;
+  margin: 0;
+  padding-bottom: 80px;
+}
+
+.case-section {
+  margin-bottom: 64px;
+  max-width: 100%;
+}
+
+.case-section h2 {
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -.02em;
+  color: var(--primary);
+  margin: 64px 0 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgb(245 245 245 / 10%);
+}
+
+.case-section h3 {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+  color: var(--primary);
+  margin: 32px 0 12px;
+}
+
+.case-section p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--secondary);
+  margin: 0 0 24px;
+}
+
+.case-section h3 + p {
+  margin-top: 8px;
+  margin-bottom: 24px;
+}
+
+.case-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.case-section ul li {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--secondary);
+  padding-left: 22px;
+  position: relative;
+  margin: 0;
+}
+
+.case-section ul li::before {
+  content: '•';
+  color: var(--accent);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;
+}
+
+.case-section ul li strong {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+/* Problem Cards (All in) */
+.problems-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.problem-card {
+  background: rgb(245 245 245 / 3%);
+  border: 1px solid rgb(245 245 245 / 8%);
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.problem-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.problem-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-red {
+  background: #C77F7F;
+  box-shadow: 0 0 0 4px rgba(199, 127, 127, 0.15);
+}
+
+.problem-card h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+.problem-card p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--secondary);
+}
+
+/* Screens & Image Grids */
+.screens-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.screens-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid rgb(245 245 245 / 10%);
+  display: block;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.image-grid-three {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.image-grid-three .case-image-full {
+  aspect-ratio: 1145 / 750;
+  object-fit: cover;
+  height: 100%;
+  margin-bottom: 0;
+  background: rgb(245 245 245 / 3%);
+}
+
+/* Character Steps & Tools (ARKA 123) */
+.character-step {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.step-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.step-desc {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--secondary);
+}
+
+.case-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.case-tools span {
+  padding: 6px 12px;
+  background: rgb(245 245 245 / 10%);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--primary);
+}
+
+/* Live Site Embed & Result Details */
+.live-site-wrapper {
+  width: 100%;
+  height: 600px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgb(245 245 245 / 10%);
+  margin: 32px 0;
+  background: rgb(245 245 245 / 3%);
+  position: relative;
+}
+
+.live-site-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.result-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 24px;
+  border-top: 1px solid rgb(245 245 245 / 10%);
+}
+
+.result-details p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--secondary);
+}
+
+.result-details strong {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .case-summary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .problems-grid {
+    grid-template-columns: 1fr;
+  }
+  .image-grid-three {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .case-intro,
+  .case-subtitle {
+    font-size: 17px;
+  }
+  .case-section p,
+  .case-section ul li {
+    font-size: 16px;
+  }
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .case-summary-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .screens-grid,
+  .image-grid-three {
+    grid-template-columns: 1fr;
+  }
+  .image-grid-three .case-image-full {
+    aspect-ratio: auto;
   }
 }
