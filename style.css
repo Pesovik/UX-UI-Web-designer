@@ -204,7 +204,7 @@ h1 {
 }
 
 .project-tags span {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
   padding: 6px 12px;
   background: rgb(245 245 245 / 10%);
@@ -237,7 +237,7 @@ h1 {
 }
 
 .project-metrics span {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   color: var(--secondary);
   display: flex;
@@ -575,7 +575,7 @@ h2 {
 /* Название учебного заведения */
 .edu-school {
   font-family: 'Manrope', sans-serif;
-  font-size: 14px; /* Как вы просили */
+  font-size: 15px; /* Как вы просили */
   font-weight: 600; /* Жирный */
   color: var(--primary);
   line-height: 1.4;
@@ -584,7 +584,7 @@ h2 {
 /* Название курса */
 .edu-course {
   font-family: 'Manrope', sans-serif;
-  font-size: 14px; /* Как вы просили */
+  font-size: 15px; /* Как вы просили */
   font-weight: 400;
   color: var(--secondary);
   line-height: 1.4;
@@ -593,7 +593,7 @@ h2 {
 /* Даты */
 .edu-date {
   font-family: 'Manrope', sans-serif;
-  font-size: 14px; /* Такой же размер, как у .edu-course */
+  font-size: 15px; /* Такой же размер, как у .edu-course */
   font-weight: 400; /* Такой же вес, как у .edu-course */
   color: var(--secondary); /* Такой же цвет, как у .edu-course */
   line-height: 1.4;
@@ -675,7 +675,7 @@ h2 {
   align-items: center;
   gap: 8px;
   color: var(--secondary);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
   margin-bottom: 34px;
   transition: color 0.2s ease;
@@ -714,7 +714,7 @@ h2 {
 }
 
 .image-caption {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   line-height: 1.5;
   color: var(--secondary);
@@ -944,7 +944,7 @@ h2 {
 
 .step-desc {
   margin: 0;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   line-height: 1.5;
   color: var(--secondary);
@@ -961,7 +961,7 @@ h2 {
   padding: 6px 12px;
   background: rgb(245 245 245 / 10%);
   border-radius: 8px;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
   color: var(--primary);
 }
