@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nevo Studio Case Study">
+  <title>Nevo Studio — Case Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-frame">
+    <header class="header">
+      <a class="wordmark" href="index.html" aria-label="Homepage">Snezhana Haiduchonok</a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="case-hero">
+      <a href="index.html" class="back-link">← Back to portfolio</a>
+      
+      <h1 class="case-title">Nevo Studio — Website & Landing</h1>
+      <p class="case-subtitle">
+        A modern landing page for a design studio specializing in branding, architecture and consulting.
+      </p>
+
+      <!-- Главная обложка кейса -->
+      <img class="case-image-full" src="images/project-2.png" alt="Nevo Studio Hero Image">
+
+      <div class="case-summary-grid case-summary-grid--3">
+        <div class="summary-block">
+          <h4>Role</h4>
+          <p>Web Designer</p>
+        </div>
+        <div class="summary-block">
+          <h4>Tool</h4>
+          <p>Figma</p>
+        </div>
+        <div class="summary-block">
+          <h4>Type</h4>
+          <p>Design test</p>
+        </div>
+      </div>
+
+      <div class="case-content">
+        
+        <div class="case-section">
+          <h2>The Brief</h2>
+          <p>
+            Design a modern, intelligent landing page for NEVO Studio, a studio working across branding, retail architecture and consulting. The page should communicate a connected approach to strategy, environment and visual identity.
+          </p>
+          <p><strong>Key goals:</strong></p>
+          <ul class="challenge-list">
+            <li>Present the studio’s expertise</li>
+            <li>Showcase selected projects</li>
+            <li>Build trust with a B2B audience</li>
+            <li>Guide visitors toward an inquiry</li>
+          </ul>
+        </div>
+
+        <div class="case-section">
+          <h2>Structure & Wireframe</h2>
+          <p>
+            The page introduces the studio, explains its services, presents work and values, then provides pricing and a clear way to start a conversation.
+          </p>
+          <p>
+            The layout guides visitors from the studio introduction to its services, selected projects and contact form.
+          </p>
+
+          <div class="journey-grid">
+            <div class="journey-col">
+              <h3>We built a logical user journey: from introduction to projects, principles and contact.</h3>
+              <ol class="journey-steps">
+                <li class="journey-step">
+                  <span class="journey-num">1</span>
+                  <span>Learn about the studio</span>
+                </li>
+                <li class="journey-step">
+                  <span class="journey-num">2</span>
+                  <span>Explore competencies and projects</span>
+                </li>
+                <li class="journey-step">
+                  <span class="journey-num">3</span>
+                  <span>Discover the approach</span>
+                </li>
+                <li class="journey-step">
+                  <span class="journey-num">4</span>
+                  <span>Send a request</span>
+                </li>
+              </ol>
+            </div>
+
+            <div class="flow-diagram">
+              <span class="flow-dot" aria-hidden="true"></span>
+              <div class="flow-node">Hero</div>
+              <div class="flow-node">Competences</div>
+              <div class="flow-node">Portfolio</div>
+              <div class="flow-node">Values &amp; Process</div>
+              <div class="flow-node">Trusted by</div>
+              <div class="flow-node">Contact</div>
+              <span class="flow-dot" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <!-- Скроллящийся фрейм для длинного wireframe -->
+          <div class="scrollable-frame">
+            <img src="images/nevo-wireframe.png" alt="Nevo Studio Wireframe" loading="lazy">
+          </div>
+        </div>
+
+        <a href="index.html" class="back-link">← Back to portfolio</a>
+
+      </div>
+    </main>
+  </div>
+    
+  <!-- Кнопка Наверх -->
+  <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Scroll to top">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <script>
+    const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+
+    // Отслеживаем прокрутку страницы
+    window.onscroll = function() {
+      // Если прокрутили больше 300 пикселей вниз
+      if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        scrollToTopBtn.classList.add("show"); // Показываем кнопку
+      } else {
+        scrollToTopBtn.classList.remove("show"); // Скрываем кнопку
+      }
+    };
+
+    // При клике на кнопку
+    scrollToTopBtn.addEventListener("click", function() {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth" // Плавная прокрутка
+      });
+    });
+  </script>
+</body>
+</html>
