@@ -1287,6 +1287,12 @@ h2 {
     aspect-ratio: auto;
   }
 }
+/* Скрываем стрелки в кнопках ТОЛЬКО на мобильных устройствах */
+@media (max-width: 900px) {
+  .button span[aria-hidden="true"] {
+    display: none !important;
+  }
+}
 
 /* Utility margin and font-weight classes */
 .mt-0 {margin-top:0;}
